@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+*.pt
+.DS_Store
+.pytest_cache/
+data/video/
+data/events.db
+*.db-shm
+*.db-wal

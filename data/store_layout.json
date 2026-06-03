@@ -1,0 +1,42 @@
+{
+  "stores": [
+    {
+      "store_id": "ST1008",
+      "store_name": "Brigade Road Bangalore",
+      "open_hours": { "open": "11:00", "close": "22:00" },
+      "cameras": [
+        { "camera_id": "CAM1", "role": "floor",   "description": "Back wall - Korean/Minimalist brands" },
+        { "camera_id": "CAM2", "role": "floor",   "description": "Back wall - Faces Canada/Loreal" },
+        { "camera_id": "CAM3", "role": "billing", "description": "Cash counter and billing area" },
+        { "camera_id": "CAM4", "role": "overview","description": "Overview camera" },
+        { "camera_id": "CAM5", "role": "entry",   "description": "Entry/exit glass door" }
+      ],
+      "zones": [
+        { "zone_id": "ST1008_ENTRY",   "zone_name": "Entry",         "zone_type": "ENTRY",   "camera_ids": ["CAM5"], "is_revenue_zone": false },
+        { "zone_id": "ST1008_FOH",     "zone_name": "F.O.H.",        "zone_type": "DISPLAY", "camera_ids": ["CAM1","CAM2"], "is_revenue_zone": true },
+        { "zone_id": "ST1008_KOREAN",  "zone_name": "Korean Beauty", "zone_type": "SHELF",   "camera_ids": ["CAM1"], "is_revenue_zone": true },
+        { "zone_id": "ST1008_FACES",   "zone_name": "Faces Canada",  "zone_type": "SHELF",   "camera_ids": ["CAM2"], "is_revenue_zone": true },
+        { "zone_id": "ST1008_LOREAL",  "zone_name": "Loreal",        "zone_type": "SHELF",   "camera_ids": ["CAM2"], "is_revenue_zone": true },
+        { "zone_id": "ST1008_BILLING", "zone_name": "Billing",       "zone_type": "BILLING", "camera_ids": ["CAM3"], "is_revenue_zone": false }
+      ]
+    },
+    {
+      "store_id": "STORE_BLR_002",
+      "store_name": "Store 2 Bangalore",
+      "open_hours": { "open": "11:00", "close": "22:00" },
+      "cameras": [
+        { "camera_id": "entry_1",      "role": "entry",   "description": "Entry camera 1" },
+        { "camera_id": "entry_2",      "role": "entry",   "description": "Entry camera 2" },
+        { "camera_id": "zone",         "role": "floor",   "description": "Main floor zone coverage" },
+        { "camera_id": "billing_area", "role": "billing", "description": "Billing counter area" }
+      ],
+      "zones": [
+        { "zone_id": "BLR002_ENTRY",   "zone_name": "Entry",       "zone_type": "ENTRY",   "camera_ids": ["entry_1","entry_2"], "is_revenue_zone": false },
+        { "zone_id": "BLR002_FOH",     "zone_name": "F.O.H.",      "zone_type": "DISPLAY", "camera_ids": ["zone"], "is_revenue_zone": true },
+        { "zone_id": "BLR002_WALL_L",  "zone_name": "Left Walls",  "zone_type": "SHELF",   "camera_ids": ["zone"], "is_revenue_zone": true },
+        { "zone_id": "BLR002_WALL_R",  "zone_name": "Right Walls", "zone_type": "SHELF",   "camera_ids": ["zone"], "is_revenue_zone": true },
+        { "zone_id": "BLR002_BILLING", "zone_name": "Billing",     "zone_type": "BILLING", "camera_ids": ["billing_area"], "is_revenue_zone": false }
+      ]
+    }
+  ]
+}
